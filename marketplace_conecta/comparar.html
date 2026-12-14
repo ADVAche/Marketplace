@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace Conecta | Comparar productos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="brand" href="index.html">Marketplace Conecta</a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#categorias">Categorías</a>
+                <a class="active" href="comparar.html">Comparar</a>
+                <a href="compra.html">Mis pedidos</a>
+                <a href="compra.html#resumen">Carrito</a>
+                <a href="compra.html#datos">Mi cuenta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="page-heading">
+            <h1>Compara antes de comprar</h1>
+            <p>Revisa las características y el precio total en un solo lugar.</p>
+        </section>
+
+        <section class="product-list compare-products" aria-label="Productos seleccionados">
+            <article class="product-card compact-card">
+                <div class="product-photo">[ Foto de audífonos ]</div>
+                <h2>Sound A</h2>
+                <p class="product-price">S/ 159 total</p>
+                <a class="small-link" href="#comparison-table">Quitar de la comparación</a>
+            </article>
+            <article class="product-card compact-card">
+                <div class="product-photo">[ Foto de audífonos ]</div>
+                <h2>Sound B</h2>
+                <p class="product-price">S/ 189 total</p>
+                <a class="small-link" href="#comparison-table">Quitar de la comparación</a>
+            </article>
+        </section>
+
+        <section id="comparison-table" class="table-panel" aria-labelledby="comparison-title">
+            <h2 id="comparison-title" class="visually-hidden">Tabla comparativa</h2>
+            <div class="table-scroll">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Característica</th>
+                            <th scope="col">Sound A</th>
+                            <th scope="col">Sound B</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Precio + envío</th>
+                            <td>S/ 149 + S/ 10</td>
+                            <td>S/ 179 + S/ 10</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Batería</th>
+                            <td>20 horas</td>
+                            <td>30 horas</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Disponibilidad</th>
+                            <td>En stock</td>
+                            <td>En stock</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Garantía / devolución</th>
+                            <td>12 meses / 7 días</td>
+                            <td>12 meses / 15 días</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Opiniones verificadas</th>
+                            <td>4.6 / 5 · 32 opiniones</td>
+                            <td>4.8 / 5 · 47 opiniones</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <details class="panel ai-panel" open>
+            <summary>✦ Comparación con IA</summary>
+            <p>Sound A cuesta menos. Sound B ofrece mayor duración de batería y un plazo de devolución más amplio.</p>
+            <p class="demo-note">Resumen de ejemplo para representar la propuesta de IA.</p>
+            <div class="button-row">
+                <a class="button button-secondary" href="#comparison-table">Elegir características</a>
+                <a class="button button-secondary" href="#comparison-table">Ver información original</a>
+            </div>
+        </details>
+
+        <div class="button-row main-actions">
+            <a class="button button-primary" href="compra.html">Agregar Sound A al carrito</a>
+            <a class="button button-primary" href="compra.html">Agregar Sound B al carrito</a>
+            <a class="button button-secondary" href="index.html">Seguir buscando</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <span>La IA te orienta; tú eliges el producto.</span>
+        <span>·</span>
+        <a href="compra.html">Ayuda y devoluciones</a>
+    </footer>
+</body>
+</html>

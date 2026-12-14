@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace Conecta | Buscar productos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="brand" href="index.html">Marketplace Conecta</a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a class="active" href="index.html">Inicio</a>
+                <a href="index.html#categorias">Categorías</a>
+                <a href="comparar.html">Comparar</a>
+                <a href="compra.html">Mis pedidos</a>
+                <a href="compra.html#resumen">Carrito</a>
+                <a href="compra.html#datos">Mi cuenta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="page-heading">
+            <h1>Encuentra lo que necesitas</h1>
+            <p>Busca, filtra y compra sin perder tiempo.</p>
+        </section>
+
+        <section class="panel search-panel" aria-labelledby="search-title">
+            <h2 id="search-title">✦ Búsqueda inteligente</h2>
+            <form class="search-form" action="index.html" method="get">
+                <div class="field search-field">
+                    <label for="product-search">¿Qué estás buscando?</label>
+                    <input id="product-search" type="search" name="busqueda"
+                           list="product-suggestions"
+                           placeholder="Audífonos inalámbricos por menos de S/ 200">
+                    <datalist id="product-suggestions">
+                        <option value="Audífonos inalámbricos por menos de S/ 200"></option>
+                        <option value="Audífonos para llamadas"></option>
+                        <option value="Audífonos con cancelación de ruido"></option>
+                    </datalist>
+                </div>
+                <button class="button button-primary" type="submit">Buscar con IA</button>
+            </form>
+            <p class="suggestions">Sugerencias: audífonos para llamadas · cancelación de ruido</p>
+            <p class="small-links">
+                <a href="#product-search">Editar búsqueda</a>
+                <span>·</span>
+                <a href="index.html">Ignorar sugerencias y buscar normalmente</a>
+            </p>
+            <p class="demo-note">Búsqueda de demostración con productos de ejemplo.</p>
+        </section>
+
+        <section id="categorias" class="filter-section" aria-label="Filtros de productos">
+            <form class="filter-row" action="index.html" method="get">
+                <div class="field">
+                    <label for="category">Categoría</label>
+                    <select id="category" name="categoria">
+                        <option>Tecnología</option>
+                        <option>Hogar</option>
+                        <option>Accesorios</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="price">Precio</label>
+                    <select id="price" name="precio">
+                        <option>Hasta S/ 200</option>
+                        <option>Hasta S/ 100</option>
+                        <option>Más de S/ 200</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="availability">Disponibilidad</label>
+                    <select id="availability" name="disponibilidad">
+                        <option>Disponible</option>
+                        <option>Todos</option>
+                    </select>
+                </div>
+                <button class="button button-secondary" type="submit">Aplicar filtros</button>
+                <a class="button button-secondary" href="index.html">Limpiar</a>
+            </form>
+        </section>
+
+        <section class="products-section" aria-labelledby="products-title">
+            <h2 id="products-title" class="section-title">2 productos encontrados</h2>
+            <div class="product-list">
+                <article class="product-card">
+                    <div class="product-photo">[ Foto del producto ]</div>
+                    <h3>Audífonos Sound A</h3>
+                    <p class="product-price">S/ 149 + envío S/ 10</p>
+                    <p class="product-detail">Disponible · Entrega mañana (ejemplo)</p>
+                    <div class="button-row">
+                        <a class="button button-primary" href="compra.html">Compra rápida</a>
+                        <a class="button button-secondary" href="comparar.html">Ver detalles</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-photo">[ Foto del producto ]</div>
+                    <h3>Audífonos Sound B</h3>
+                    <p class="product-price">S/ 179 + envío S/ 10</p>
+                    <p class="product-detail">Disponible · Entrega en 2 días (ejemplo)</p>
+                    <div class="button-row">
+                        <a class="button button-primary" href="compra.html">Compra rápida</a>
+                        <a class="button button-secondary" href="comparar.html">Ver detalles</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <aside class="notice">
+            Compra rápida: revisa tu dirección y medio de pago antes de confirmar.
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <a href="compra.html">Ayuda</a>
+        <span>·</span>
+        <a href="compra.html#datos">Seguridad y privacidad</a>
+        <span>·</span>
+        <a href="compra.html">Mis pedidos</a>
+    </footer>
+</body>
+</html>

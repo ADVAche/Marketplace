@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace Conecta | Revisar compra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a class="brand" href="index.html">Marketplace Conecta</a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#categorias">Categorías</a>
+                <a href="comparar.html">Comparar</a>
+                <a class="active" href="compra.html">Mis pedidos</a>
+                <a href="#resumen">Carrito</a>
+                <a href="#datos">Mi cuenta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="page-heading">
+            <h1>Revisa tu compra</h1>
+            <p>Paso 2 de 3: revisa tus datos antes de confirmar.</p>
+        </section>
+
+        <nav class="steps" aria-label="Pasos de compra">
+            <a class="step" href="index.html">✓ 1. Elegir producto</a>
+            <span class="step current">2. Revisar datos</span>
+            <a class="step" href="confirmacion.html">3. Confirmar compra</a>
+            <span class="text-size-label">A− &nbsp; A+</span>
+        </nav>
+
+        <details class="panel assistant-panel" open>
+            <summary>Asistente de voz · Activado</summary>
+            <p id="voice-message">“Revisa tu dirección y el medio de pago. Cuando estés listo, continúa.”</p>
+            <p class="demo-note">Guía de demostración en pantalla. No se conecta a un servicio de voz.</p>
+            <a class="button button-secondary" href="#voice-message">Ver instrucción</a>
+        </details>
+
+        <div class="checkout-layout">
+            <section id="datos" class="panel delivery-panel" aria-labelledby="delivery-title">
+                <h2 id="delivery-title">Tus datos de entrega</h2>
+                <form action="confirmacion.html" method="get">
+                    <div class="field">
+                        <label for="customer-name">Nombre completo</label>
+                        <input id="customer-name" name="nombre" type="text" value="María Pérez" required>
+                    </div>
+                    <div class="field">
+                        <label for="customer-address">Dirección de entrega</label>
+                        <input id="customer-address" name="direccion" type="text"
+                               value="Av. Ejemplo 123, Lima" required>
+                    </div>
+                    <div class="field">
+                        <label for="payment-method">Medio de pago</label>
+                        <select id="payment-method" name="pago" required>
+                            <option value="tarjeta">Tarjeta terminada en 1234</option>
+                            <option value="transferencia">Transferencia bancaria</option>
+                            <option value="contra-entrega">Pago contra entrega</option>
+                        </select>
+                    </div>
+                    <p class="small-links"><a href="#datos">Editar datos antes de continuar</a></p>
+                    <p class="privacy-note">Revisa tus datos antes de confirmar. Esta demostración no procesa pagos reales.</p>
+                    <div class="button-row">
+                        <a class="button button-secondary" href="index.html">Volver al paso anterior</a>
+                        <button class="button button-primary" type="submit">Continuar a confirmación</button>
+                    </div>
+                </form>
+            </section>
+
+            <aside id="resumen" class="panel order-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Resumen del pedido</h2>
+                <p>Audífonos Sound A · 1 unidad</p>
+                <hr>
+                <p>Producto: S/ 149</p>
+                <p>Envío: S/ 10</p>
+                <p class="total-price">Total: S/ 159</p>
+                <p class="privacy-note">No se realizará ningún pago hasta que confirmes.</p>
+            </aside>
+        </div>
+
+        <p class="notice">✓ Tus datos están completos. Puedes revisarlos o modificarlos antes de continuar.</p>
+    </main>
+
+    <footer class="site-footer">
+        <a href="compra.html#datos">¿Necesitas ayuda?</a>
+        <span>·</span>
+        <a href="compra.html#datos">Atención al cliente</a>
+        <span>·</span>
+        <a href="compra.html#datos">Privacidad</a>
+    </footer>
+</body>
+</html>
